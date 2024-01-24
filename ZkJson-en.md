@@ -1,0 +1,106 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
+# ZkJson class
+
+The main class, which is the factory of the corresponding Json converter. Also has properties used for settings. **Important:** in this context, __serialization__ means loading **from** `ZooKeeper` into a Json file, and __deserialization__ means loading from a Json file **into** `ZooKeeper`!
+
+### Properties
+
+- `public ZooKeeper ZooKeeper { get; set; }` - an instance of `org.apache.zookeeper.ZooKeeper` from the [ZooKeeperNetEx](https://www.nuget.org/packages/ZooKeeperNetEx) library. It is assumed that the connection has already been established and the necessary authentication has been completed.
+- `public string Root { get; set; } = "/";` - specifies additional movement along the tree relative to the original `chroot`. The default value is `"/"`, corresponding to no additional offset.
+- `public List<ACL> AclList { get; set; } = [new ACL((int)Perms.ALL, Ids.ANYONE_ID_UNSAFE)];` - sets the rule for access to ALL nodes of the created/updated subtree. The default is Full Control.
+- `public ZkAction Action { get; set; } = ZkAction.Replace;` - sets the method for updating the subtree. The current version only implements a complete replacement.
+
+### Methods
+- `public void Reset();` - Sets the `ZkJson` instance to the ready state. Should be called after serialization or deserialization is performed when the instance needs to be reused.
+- `public async Task DeleteAsync();` - an auxiliary method not related to serialization or deserialization, but related to the internal implementation and also useful. Deletes a subtree.
+
+In addition to the above, the `ZkJson` class implements abstract methods of the parent class `System.Text.Json.Serialization.JsonConverterFactory`.
+
+### Examples
+#### General actions
+````
+     ZooKeeper zk;
+
+     // An instance of `ZooKeeper` is created, a connection to the cluster is expected...
+
+     ...
+
+     // Connection established!
+
+     ZkJson factory = new()
+     {
+         ZooKeeper = zk,
+     };
+````
+#### Reading a Json file from `ZooKeeper`
+````
+     JsonSerializerOptions serializerOptions = new()
+     {
+         WriteIndented = true, // Let it be beautiful
+     };
+
+     // Be sure to add our ZkJson instance to the list of converters!
+
+     serializerOptions.Converters.Add(factory);
+
+     // Write the file to the stream:
+
+     Stream output;
+
+     // Open the stream somehow
+
+     ...
+
+     // We write the file to the stream, ZkStub.Instance is just a plug, serializerOptions is a must!
+
+     JsonSerializer.Serialize(output, ZkStub.Instance, serializerOptions);
+
+     // Or in asynchronous code:
+     // await JsonSerializer.SerializeAsync(output, ZkStub.Instance, serializerOptions);
+
+     // Get `System.Text.Json.JsonElement` to bypass it or deserialize it into another object:
+     // First reset the factory state
+
+     factory.Reset();
+     JsonElement jsonElement = JsonSerializer.SerializeToElement(ZkStub.Instance, serializerOptions);
+````
+#### Writing a Json file to `ZooKeeper`
+````
+     JsonSerializerOptions serializerOptions = new();
+
+     // Be sure to add our ZkJson instance to the list of converters!
+     serializerOptions.Converters.Add(factory);
+
+     // We will read the file from the stream:
+
+     Stream input;
+
+     // Open the stream somehow
+
+     ...
+
+     // Read the file from the stream, ZkStub is just a plug type, serializerOptions is a must!
+
+     JsonSerializer.Deserialize<ZkStub>(input, serializerOptions);
+
+     // Or in asynchronous code:
+     // await JsonSerializer.DeserializeAsync<ZkStub>(options.Reader, serializerOptions);
+
+     // Let's say we have a `System.Text.Json.JsonElement` object into which we have serialized another object,
+     // and we will write it in `ZooKeeper`:
+
+     // First reset the factory state
+
+     factory.Reset();
+     JsonSerializer.Deserialize<ZkStub>(jsonElement, options);
+````
+#### Removing a subtree in `ZooKeeper`
+````
+     factory.DeleteAsync().Wait();
+
+     // Or in asynchronous code:
+     // await factory.DeleteAsync();
+````
+
+**Start:** ([Overview](Overview)) **Next:** ([ZkAction](ZkAction-en))
