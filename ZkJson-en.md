@@ -9,9 +9,9 @@ The main class, which is the factory of the corresponding Json converter. Also h
 ### Properties
 
 - `public ZooKeeper ZooKeeper { get; set; }` - an instance of `org.apache.zookeeper.ZooKeeper` from the [ZooKeeperNetEx](https://www.nuget.org/packages/ZooKeeperNetEx) library. It is assumed that the connection has already been established and the necessary authentication has been completed.
-- `public string Root { get; set; } = "/";` - specifies additional movement along the tree relative to the original `chroot`. The default value is `"/"`, corresponding to no additional offset.
+- `public string Root { get; set; } = "/";` - specifies additional movement along the tree relative to the original `chroot`. The default value is `"/"`, corresponding to no additional offset.Thus, the absolute path of the node we are accessing will be `/<chroot>/<Root>`, where `<chroot>` is the initial offset defined in the connection string, and `<Root>` is the value of this property.
 
-**Important:** if the initial `chroot` is specified in the connection string, then at least its parent node there must be in `ZooKeeper`!
+**Important:** When accessing a node, at least its parent node must be set to `ZooKeeper`!
 
 - `public List<ACL> AclList { get; set; } = [new ACL((int)Perms.ALL, Ids.ANYONE_ID_UNSAFE)];` - sets the rule for access to ALL nodes of the created/updated subtree. The default is Full Control.
 - `public ZkAction Action { get; set; } = ZkAction.Replace;` - sets the method for updating the subtree. The current version only implements a complete replacement.
