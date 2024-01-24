@@ -12,7 +12,7 @@ All classes are contained in the `Net.Leksi.ZkJson` namespace.
 
 - [ZkAction](ZkAction-en) - an enumeration whose elements correspond to the options for updating data in `ZooKeeper`; in the current version only the option of complete replacement is implemented.
 
-- [ZkNode](ZkNode-en) - a stub class to indicate to the serialization/deserialization processor that the appropriate Json converter should be used.
+- [ZkStub](ZkStub-en) - a stub class to indicate to the serialization/deserialization processor that the appropriate Json converter should be used.
 
 It is also suggested that you familiarize yourself with the demonstration projects:
 - [Demo:ZkJsonDemo](Demo-ZkJsonDemo) - a utility for reading, writing and deleting `ZooKeeper` data. For simplicity, it is implemented without authentication and authorization.
