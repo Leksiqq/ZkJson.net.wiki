@@ -19,9 +19,13 @@
 #### Общие действия
 ````
     ZooKeeper zk;
+
     // Создаётся экземпляр `ZooKeeper`, ожидается соединение с кластером ...
+
     ...
+
     // Соединение установлено!
+
     ZkJson factory = new() 
     {
         ZooKeeper = zk,
@@ -33,45 +37,66 @@
     {
         WriteIndented = true, // Пусть будет красиво
     };
+
     // Обязательно добавляем наш экземпляр ZkJson в список конвертеров!
+
     serializerOptions.Converters.Add(factory);
+
     // Запишем файл в поток:
+
     Stream output;
+
     // Открываем поток как-то
+
     ...
+
     // Пишем файл в поток, ZkStub.Instance - просто затычка, serializerOptions - обязательно!
+
     JsonSerializer.Serialize(output, ZkStub.Instance, serializerOptions);
+
     // Или в асинхронном коде: 
     // await JsonSerializer.SerializeAsync(output, ZkStub.Instance, serializerOptions);
 
-    // Или получим `System.Text.Json.JsonElement`, чтобы его обходить или десериализовать в другой объект:
+    // Получим `System.Text.Json.JsonElement`, чтобы его обходить или десериализовать в другой объект:
     // Сначала сбрасываем состояние фабрики
+
     factory.Reset();
     JsonElement jsonElement = JsonSerializer.SerializeToElement(ZkStub.Instance, serializerOptions);
 ````
 #### Запись Json-файла в `ZooKeeper`
 ````
     JsonSerializerOptions serializerOptions = new();
+
     // Обязательно добавляем наш экземпляр ZkJson в список конвертеров!
     serializerOptions.Converters.Add(factory);
+
     // Будем читать файл из потока:
+
     Stream input;
+
     // Открываем поток как-то
+
     ...
+
     // Читаем файл из потока, ZkStub - просто тип-затычка, serializerOptions - обязательно!
+
     JsonSerializer.Deserialize<ZkStub>(input, serializerOptions);
+
     // Или в асинхронном коде: 
     // await JsonSerializer.DeserializeAsync<ZkStub>(options.Reader, serializerOptions);
 
-    // Или у нас есть объект `System.Text.Json.JsonElement`, в который мы сериализовали другой объект, 
+    // Пусть у нас есть объект `System.Text.Json.JsonElement`, в который мы сериализовали другой объект, 
     // и мы запишем в `ZooKeeper` его:
+
     // Сначала сбрасываем состояние фабрики
+
     factory.Reset();
     JsonSerializer.Deserialize<ZkStub>(jsonElement, options);
 ````
 #### Удаление поддерева в `ZooKeeper`
 ````
     factory.DeleteAsync().Wait();
+
     // Или в асинхронном коде: 
     // await factory.DeleteAsync();
 ````
