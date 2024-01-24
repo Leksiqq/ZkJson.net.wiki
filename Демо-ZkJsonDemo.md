@@ -4,7 +4,7 @@
 
 Исходники лежат [здесь](../tree/master/ZkJsonDemo).
 
-Скомпилированные приложения для Windows (net8.0, net6.0) можно скачать [здесь](../releases/download/v1.0.1/ZkJsonDemo.zip).
+Скомпилированные приложения для Windows (net8.0, net6.0) можно скачать [здесь](../releases/download/v1.0.3/ZkJsonDemo.zip).
 
 Это консольное приложение, можно перейти в каталог с файлом ZkJsonDemo.exe и запустить его без параметров.
 
@@ -59,4 +59,15 @@
 
 ![vm2](https://github.com/Leksiqq/ZkJson.net/assets/103742789/c783c4f4-37c9-43cb-a5f6-7f4f056ee46d)
 
+Видим, что какая-то похожая на наши данные структура появилась.
 
+Теперь прочитаем данные из `ZooKeeper` на консоль:
+
+![run3](https://github.com/Leksiqq/ZkJson.net/assets/103742789/5713e6ae-89ac-44fa-87fb-b7c3ea7a0e39)
+
+Получили точно такой же файл, как исходный.
+
+Теперь попробуем удалить результаты наших экспериментов:
+
+![run4](https://github.com/Leksiqq/ZkJson.net/assets/103742789/9def4fb4-30af-4c53-af9b-640252de44e1)
+![vm3](https://github.com/Leksiqq/ZkJson.net/assets/103742789/912d8192-197b-4073-856d-6e9e736de1bb)
