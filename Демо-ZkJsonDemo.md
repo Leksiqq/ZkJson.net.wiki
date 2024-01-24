@@ -71,3 +71,8 @@
 
 ![run4](https://github.com/Leksiqq/ZkJson.net/assets/103742789/9def4fb4-30af-4c53-af9b-640252de44e1)
 ![vm3](https://github.com/Leksiqq/ZkJson.net/assets/103742789/912d8192-197b-4073-856d-6e9e736de1bb)
+
+Ничего не осталось.
+
+**Раньше:** ([ZkStub](ZkStub-ru)) **Начало:** ([Обзор](Обзор)) **Дальше:** ([Демо:TestProject1](Демо-TestProject1))
+
