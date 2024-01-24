@@ -44,7 +44,7 @@ Let's run the application to write from the `test.json` file in `ZooKeeper`:
 
 ![run1](https://github.com/Leksiqq/ZkJson.net/assets/103742789/799d4cda-3e7a-4d7c-a25c-45301d6b4bb3)
 
-We received an exception because we did not meet the requirement that at least the parent node of the one being accessed must already be present ([ZkJson](ZkJson-ru), description of the `Root` property)!
+We received an exception because we did not meet the requirement that at least the parent node of the one being accessed must already be present ([ZkJson](ZkJson-en), description of the `Root` property)!
 
 So let's create it manually:
 
@@ -76,4 +76,4 @@ Now let's try to delete the results of our experiments:
 
 Nothing left.
 
-**Previously:** ([ZkStub](ZkStub-ru)) **Start:** ([Review](Review)) **Next:** ([Demo:TestProject1](Demo-TestProject1))
+**Previously:** ([ZkStub](ZkStub-en)) **Start:** ([Overview](Overview)) **Next:** ([Demo:TestProject1](Demo-TestProject1))
