@@ -42,3 +42,21 @@
 
 ![run1](https://github.com/Leksiqq/ZkJson.net/assets/103742789/799d4cda-3e7a-4d7c-a25c-45301d6b4bb3)
 
+Получили исключение, так как не выполнили требование, что хотя бы родительский узел того, к которому происходит обращение, должен уже присутствовать ([ZkJson](ZkJson-ru), описание свойства `Root`)! 
+
+Так что создадим его руками:
+
+![vm1](https://github.com/Leksiqq/ZkJson.net/assets/103742789/d855bb41-196a-4abc-b9ce-a3157190ec49)
+
+Снова запустим запись из файла `test.json` в `ZooKeeper`:
+
+![run2](https://github.com/Leksiqq/ZkJson.net/assets/103742789/62c4fb58-b0ae-4adc-9513-72ff9fbc9b8d)
+
+Успешно!
+
+Посмотрим в `ZooKeeper`:
+
+
+![vm2](https://github.com/Leksiqq/ZkJson.net/assets/103742789/c783c4f4-37c9-43cb-a5f6-7f4f056ee46d)
+
+
