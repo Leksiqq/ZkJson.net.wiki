@@ -50,7 +50,7 @@
 
 Снова запустим запись из файла `test.json` в `ZooKeeper`:
 
-![run2](https://github.com/Leksiqq/ZkJson.net/assets/103742789/62c4fb58-b0ae-4adc-9513-72ff9fbc9b8d)
+![run2](https://github.com/Leksiqq/ZkJson.net/assets/103742789/dbc464fb-7552-4a7f-888d-e4ec1932ebb6)
 
 Успешно!
 
