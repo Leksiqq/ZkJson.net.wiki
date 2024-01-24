@@ -29,5 +29,19 @@
 ````
 #### Чтение Json-файла из `ZooKeeper`
 ````
+    JsonSerializerOptions serializerOptions = new()
+    {
+        WriteIndented = true, // Пусть будет красиво
+    };
+    // Обязательно добавляем наш экземпляр ZkJson в список конвертеров!
+    serializerOptions.Converters.Add(factory);
+    // Запишем файл в поток:
+    Stream output;
+    // Открываем поток как-то
+    ...
+    // Пишем файл в поток, ZkNode.Node - просто затычка, serializerOptions - обязательно!
+    JsonSerializer.Serialize(output, ZkNode.Node, serializerOptions);
+    // Или в асинхронном коде: await JsonSerializer.SerializeAsync(output, ZkNode.Node, serializerOptions);
 
+    
 ````
