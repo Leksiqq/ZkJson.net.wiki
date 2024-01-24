@@ -36,6 +36,5 @@
 ````
 и загрузим его в `ZooKeeper` в каталог `/ZkJsonDemo/test1`. Сначала проверим, что его там нет:
 
-![vm0](https://github.com/Leksiqq/ZkJson.net/assets/103742789/6e567886-9435-4d1c-be0a-32e0fe488255)
-
+![vm0](https://github.com/Leksiqq/ZkJson.net/assets/103742789/a1032c65-ef5d-45db-a00a-4c614fb8f458)
 
