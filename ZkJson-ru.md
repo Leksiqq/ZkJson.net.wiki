@@ -39,9 +39,12 @@
     Stream output;
     // Открываем поток как-то
     ...
-    // Пишем файл в поток, ZkNode.Node - просто затычка, serializerOptions - обязательно!
-    JsonSerializer.Serialize(output, ZkNode.Node, serializerOptions);
-    // Или в асинхронном коде: await JsonSerializer.SerializeAsync(output, ZkNode.Node, serializerOptions);
+    // Пишем файл в поток, ZkStub.Instance - просто затычка, serializerOptions - обязательно!
+    JsonSerializer.Serialize(output, ZkStub.Instance, serializerOptions);
+    // Или в асинхронном коде: await JsonSerializer.SerializeAsync(output, ZkStub.Instance, serializerOptions);
 
-    
+    // Или получим `System.Text.Json.JsonElement`, чтобы его обходить или десериализовать в другой объект:
+    // Сначала сбрасываем состояние фабрики
+    factory.Reset();
+    JsonElement jsonElement = JsonSerializer.SerializeToElement(ZkStub.Instance, serializerOptions);
 ````
