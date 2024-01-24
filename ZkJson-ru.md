@@ -63,7 +63,8 @@
     // Или в асинхронном коде: 
     // await JsonSerializer.DeserializeAsync<ZkStub>(options.Reader, serializerOptions);
 
-    // Или у нас есть объект `System.Text.Json.JsonElement`, в который мы сериализовали другой объект, и мы запишем в `ZooKeeper` его:
+    // Или у нас есть объект `System.Text.Json.JsonElement`, в который мы сериализовали другой объект, 
+    // и мы запишем в `ZooKeeper` его:
     // Сначала сбрасываем состояние фабрики
     factory.Reset();
     JsonSerializer.Deserialize<ZkStub>(jsonElement, options);
