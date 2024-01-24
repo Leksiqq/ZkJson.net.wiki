@@ -59,5 +59,10 @@
 ````
 ![test](https://github.com/Leksiqq/ZkJson.net/assets/103742789/44df45f2-ce19-4a2d-b586-ea2168468b91)
 
+В кипере что-то появилось!
+![vm4](https://github.com/Leksiqq/ZkJson.net/assets/103742789/b6a88c4d-51cb-46d1-9ac5-a5a21fbec9e5)
+
+
+
 
 **Раньше:** ([Демо:ZkJsonDemo](Демо-ZkJsonDemo)) **Начало:**([Обзор](Обзор))
