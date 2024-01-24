@@ -38,3 +38,7 @@
 
 ![vm0](https://github.com/Leksiqq/ZkJson.net/assets/103742789/a1032c65-ef5d-45db-a00a-4c614fb8f458)
 
+Запустим приложение на запись из файла `test.json` в `ZooKeeper`:
+
+![run1](https://github.com/Leksiqq/ZkJson.net/assets/103742789/799d4cda-3e7a-4d7c-a25c-45301d6b4bb3)
+
