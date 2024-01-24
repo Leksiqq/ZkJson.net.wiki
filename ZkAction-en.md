@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# ZkAction class
+# ZkAction enum
 
 An enumeration whose elements correspond to data update options in `ZooKeeper`; in the current version, only the full replacement option is implemented.
 ### Elements
