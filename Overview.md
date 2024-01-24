@@ -4,7 +4,7 @@ The **Net.Leksi.ZkJson** library allows you to save JSON files in [Apache ZooKee
 
 This feature can be primarily useful when creating and running microservice applications in **Docker**, when the entire configuration is placed in `ZooKeeper`, and the connection string with `ZooKeeper` is passed to the service upon startup, with the corresponding `chroot` specified.
 
-On the other hand, this library can be used to create a utility for loading the required configurations into `ZooKeeper`.
+On the other hand, this library can be used to create a utility for uploading the required configurations into `ZooKeeper`.
 
 All classes are contained in the `Net.Leksi.ZkJson` namespace.
 
