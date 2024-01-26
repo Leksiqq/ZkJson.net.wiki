@@ -8,7 +8,7 @@ On the other hand, this library can be used to create a utility for uploading th
 
 All classes are contained in the `Net.Leksi.ZkJson` namespace.
 
-- [ZkJson](ZkJson-en) - the main class, which is the factory of the corresponding Json converter. Also has properties used for settings.
+- [ZkJsonSerializer](ZkJsonSerializer-en) - the main class, which is the factory of the corresponding Json converter. Also has properties used for settings.
 
 - [ZkAction](ZkAction-en) - an enumeration whose elements correspond to the options for updating data in `ZooKeeper`; in the current version only the option of complete replacement is implemented.
 
@@ -22,4 +22,4 @@ Sources are [here](../tree/master)
 
 NuGet Package: [Net.Leksi.ZkJson](https://www.nuget.org/packages/Net.Leksi.ZkJson/)
 
-**Next:** ([ZkJson](ZkJson-en))
+**Next:** ([ZkJsonSerializer](ZkJsonSerializer-en))
