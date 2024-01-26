@@ -27,7 +27,7 @@
         ...
         // Есть
 
-        ZkJson zkJson = new()
+        ZkJsonSerializer zkJson = new()
         {
             ZooKeeper = zk,
         };
