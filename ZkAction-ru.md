@@ -6,4 +6,4 @@
 - `Replase` - при наличии в `ZooKeeper` данного поддерева, он полностью заменяется на новое.
 
 
-**Раньше:** ([ZkJson](ZkJson-ru)) **Начало:** ([Обзор](Обзор)) **Дальше:** ([ZkStub](ZkStub-ru))
+**Раньше:** ([ZkJsonSerializer](ZkJsonSerializer-ru)) **Начало:** ([Обзор](Обзор)) **Дальше:** ([ZkStub](ZkStub-ru))
