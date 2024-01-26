@@ -1,4 +1,4 @@
-# Класс ZkJson
+# Класс ZkJsonSerializer
 
 Основной класс, являющийся фабрикой соответствующего Json-конвертера. Также обладает свойствами, используемыми для настроек. 
 
@@ -31,7 +31,7 @@
 
     // Соединение установлено!
 
-    ZkJson factory = new() 
+    ZkJsonSerializer factory = new() 
     {
         ZooKeeper = zk,
     };
@@ -43,7 +43,7 @@
         WriteIndented = true, // Пусть будет красиво
     };
 
-    // Обязательно добавляем наш экземпляр ZkJson в список конвертеров!
+    // Обязательно добавляем наш экземпляр ZkJsonSerializer в список конвертеров!
 
     serializerOptions.Converters.Add(factory);
 
