@@ -27,7 +27,7 @@ Here we create a sequence of several objects of an anonymous type, which we writ
          ...
          // Eat
 
-         ZkJson zkJson = new()
+         ZkJsonSerializer zkJson = new()
          {
              ZooKeeper = zk,
          };
