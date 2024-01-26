@@ -8,4 +8,4 @@ An enumeration whose elements correspond to data update options in `ZooKeeper`; 
 - `Replase` - if there is a given subtree in `ZooKeeper`, it is completely replaced with a new one.
 
 
-**Previously:** ([ZkJson](ZkJson-en)) **Start:** ([Overview](Overview)) **Next:** ([ZkStub](ZkStub-en))
+**Previously:** ([ZkJsonSerializer](ZkJsonSerializer-en)) **Start:** ([Overview](Overview)) **Next:** ([ZkStub](ZkStub-en))
