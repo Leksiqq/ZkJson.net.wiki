@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# ZkJson class
+# ZkJsonSerializer class
 
 The main class, which is the factory of the corresponding Json converter. Also has properties used for settings. 
 
@@ -33,7 +33,7 @@ In addition to the above, the `ZkJson` class implements abstract methods of the 
 
      // Connection established!
 
-     ZkJson factory = new()
+     ZkJsonSerializer factory = new()
      {
          ZooKeeper = zk,
      };
