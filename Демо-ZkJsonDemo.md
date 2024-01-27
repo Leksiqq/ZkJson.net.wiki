@@ -8,7 +8,8 @@
 
 Это консольное приложение, можно перейти в каталог с файлом ZkJsonDemo.exe и запустить его без параметров.
 
-![run0](https://github.com/Leksiqq/ZkJson.net/assets/103742789/f836a2d0-7877-4917-9495-bf6cad3b064b)
+![run0](https://github.com/Leksiqq/ZkJson.net/assets/103742789/d2e84160-ff33-4ecb-8660-be39e862932a)
+
 
 Возьмём файл test.json:
 ````
