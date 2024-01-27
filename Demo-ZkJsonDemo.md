@@ -78,7 +78,7 @@ Let's take the update.json file:
    "para2": null
 }
 ````
-and upload it as a change to `ZooKeeper` in the `/ZkJsonDemo/test1` directory.
+and upload it as a **change** to `ZooKeeper` in the `/ZkJsonDemo/test1` directory.
 
 ![run5](https://github.com/Leksiqq/ZkJson.net/assets/103742789/58bce793-3b6d-4377-bf40-81a0d42165bc)
 
