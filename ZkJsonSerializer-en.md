@@ -17,10 +17,11 @@ The main class, which is the factory of the corresponding Json converter. Also h
 - `public ZkAction Action { get; set; } = ZkAction.Replace;` - sets the method for updating the subtree. The current version only implements a complete replacement.
 
 ### Methods
-- `public void Reset();` - Sets the `ZkJson` instance to the ready state. Should be called after serialization or deserialization is performed when the instance needs to be reused.
+- `public void Reset();` - Sets the `ZkJsonSerializer` instance to the ready state. Should be called after serialization or deserialization is performed when the instance needs to be reused.
 - `public async Task DeleteAsync();` - an auxiliary method not related to serialization or deserialization, but related to the internal implementation and also useful. Deletes a subtree.
+- `public async Task<bool> RootExists();` - an auxiliary method not related to serialization or deserialization, but related to the internal implementation and also useful. Reports whether `ZooKeeper` contains data at the path specified by the `Root` property.
 
-In addition to the above, the `ZkJson` class implements abstract methods of the parent class `System.Text.Json.Serialization.JsonConverterFactory`.
+In addition to the above, the `ZkJsonSerializer` class implements abstract methods of the parent class `System.Text.Json.Serialization.JsonConverterFactory`.
 
 ### Examples
 #### General actions
