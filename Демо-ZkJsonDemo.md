@@ -82,7 +82,7 @@
 ````
 и загрузим его в качестве изменения в `ZooKeeper` в каталог `/ZkJsonDemo/test1`.
 
-![run5](https://github.com/Leksiqq/ZkJson.net/assets/103742789/6c7d1466-1649-4246-9f5b-2366aabe91a1)
+![run5](https://github.com/Leksiqq/ZkJson.net/assets/103742789/58bce793-3b6d-4377-bf40-81a0d42165bc)
 
 
 Теперь попробуем удалить результаты наших экспериментов:
