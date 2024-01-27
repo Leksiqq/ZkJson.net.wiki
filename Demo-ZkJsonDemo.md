@@ -69,6 +69,25 @@ Now let's read the data from `ZooKeeper` to the console:
 
 We received exactly the same file as the original one.
 
+Let's take the update.json file:
+````
+{
+   "para1": {
+     "name": "zkeditor1-new"
+   },
+   "para2": null
+}
+````
+and upload it as a change to `ZooKeeper` in the `/ZkJsonDemo/test1` directory.
+
+![run5](https://github.com/Leksiqq/ZkJson.net/assets/103742789/58bce793-3b6d-4377-bf40-81a0d42165bc)
+
+Let's see what happened:
+
+![run6](https://github.com/Leksiqq/ZkJson.net/assets/103742789/69423a9e-92ab-46d8-a222-acc4d8e89ef3)
+
+As expected, the value of `./para1/name` was changed and `./para2` was removed.
+
 Now let's try to delete the results of our experiments:
 
 ![run4](https://github.com/Leksiqq/ZkJson.net/assets/103742789/9def4fb4-30af-4c53-af9b-640252de44e1)
