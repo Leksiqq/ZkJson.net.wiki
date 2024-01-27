@@ -8,7 +8,8 @@
 - `Update` - для каждого узла заданного Json выполняется следующее: 
 1. если этот узел терминальный и присутствует в `ZooKeeper`, а переданное значение не равно `null` - его значение обновляется;
 1. если этот узел присутствует в `ZooKeeper`, а переданное значение равно `null` - узел удаляется;
-1. если этот узел отсутствует в `ZooKeeper` - возбуждается исключение [ZkJsonException](ZkJsonException-ru) с `HResult == ZkJsonException.CannotUpdateArray`.
+1. если этот узел отсутствует в `ZooKeeper` - возбуждается исключение `org.apache.zookeeper.KeeperException.NoNodeException`.
+1. если этот узел является массивом - возбуждается исключение [ZkJsonException](ZkJsonException-ru) с `HResult == ZkJsonException.CannotUpdateArray`.
 
 
 **Раньше:** ([ZkJsonSerializer](ZkJsonSerializer-ru)) **Начало:** ([Обзор](Обзор)) **Дальше:** ([ZkStub](ZkStub-ru))
