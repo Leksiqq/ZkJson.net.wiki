@@ -68,6 +68,23 @@
 
 Получили точно такой же файл, как исходный.
 
+Возьмём файл update.json:
+````
+{
+  "para1": {
+    "name": "zkeditor1-new"
+  },
+  "para2": null,
+  "para3": {
+    "name": "zkeditor3"
+  }
+}
+````
+и загрузим его в качестве изменения в `ZooKeeper` в каталог `/ZkJsonDemo/test1`.
+
+![run5](https://github.com/Leksiqq/ZkJson.net/assets/103742789/6c7d1466-1649-4246-9f5b-2366aabe91a1)
+
+
 Теперь попробуем удалить результаты наших экспериментов:
 
 ![run4](https://github.com/Leksiqq/ZkJson.net/assets/103742789/9def4fb4-30af-4c53-af9b-640252de44e1)
