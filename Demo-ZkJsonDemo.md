@@ -10,7 +10,7 @@ Compiled applications for Windows (net8.0, net6.0) can be downloaded [here](../r
 
 This is a console application, you can go to the directory with the ZkJsonDemo.exe file and run it without parameters.
 
-![run0](https://github.com/Leksiqq/ZkJson.net/assets/103742789/f836a2d0-7877-4917-9495-bf6cad3b064b)
+![run0](https://github.com/Leksiqq/ZkJson.net/assets/103742789/d2e84160-ff33-4ecb-8660-be39e862932a)
 
 Let's take the test.json file:
 ````
