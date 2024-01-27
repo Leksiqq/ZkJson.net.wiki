@@ -1,6 +1,6 @@
 **Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
 
-# Class ZkJsonException
+# ZkJsonException class
 
 Exception.
 
