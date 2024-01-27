@@ -6,4 +6,4 @@
 
 - `public static ZkStub Instance { get; }` - используется как экземпляр, там где требуется.
 
-**Раньше:** ([ZkAction](ZkAction-ru)) **Начало:** ([Обзор](Обзор)) **Дальше:** ([Демо:ZkJsonDemo](Демо-ZkJsonDemo))
+**Раньше:** ([ZkAction](ZkAction-ru)) **Начало:** ([Обзор](Обзор)) **Дальше:** ([ZkJsonException](ZkJsonException-ru))
