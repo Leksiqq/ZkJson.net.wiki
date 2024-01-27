@@ -74,10 +74,7 @@
   "para1": {
     "name": "zkeditor1-new"
   },
-  "para2": null,
-  "para3": {
-    "name": "zkeditor3"
-  }
+  "para2": null
 }
 ````
 и загрузим его в качестве изменения в `ZooKeeper` в каталог `/ZkJsonDemo/test1`.
