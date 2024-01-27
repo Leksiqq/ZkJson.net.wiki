@@ -83,6 +83,8 @@
 
     ...
 
+    factory.Action = ZkAction.Replace; // или ZkAction.Update, если обновляем отдельные поля
+
     // Читаем файл из потока, ZkStub - просто тип-затычка, serializerOptions - обязательно!
 
     JsonSerializer.Deserialize<ZkStub>(input, serializerOptions);
