@@ -81,6 +81,10 @@
 
 ![run5](https://github.com/Leksiqq/ZkJson.net/assets/103742789/58bce793-3b6d-4377-bf40-81a0d42165bc)
 
+Посмотрим, что получилось:
+
+![run6](https://github.com/Leksiqq/ZkJson.net/assets/103742789/69423a9e-92ab-46d8-a222-acc4d8e89ef3)
+
 
 Теперь попробуем удалить результаты наших экспериментов:
 
