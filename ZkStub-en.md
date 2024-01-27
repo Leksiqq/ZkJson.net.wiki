@@ -8,4 +8,4 @@ A stub class to indicate to the serialization/deserialization processor that the
 
 - `public static ZkStub Instance { get; }` - used as an instance, where required.
 
-**Previously:** ([ZkAction](ZkAction-en)) **Start:** ([Overview](Overview)) **Next:** ([Demo:ZkJsonDemo](Demo-ZkJsonDemo))
+**Previously:** ([ZkAction](ZkAction-en)) **Start:** ([Overview](Overview)) **Next:** ([ZkJsonException](ZkJsonException-en))
