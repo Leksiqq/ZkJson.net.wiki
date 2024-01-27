@@ -86,6 +86,8 @@ In addition to the above, the `ZkJsonSerializer` class implements abstract metho
 
      ...
 
+    factory.Action = ZkAction.Replace; // or ZkAction.Update, if we update individual fields
+
      // Read the file from the stream, ZkStub is just a plug type, serializerOptions is a must!
 
      JsonSerializer.Deserialize<ZkStub>(input, serializerOptions);
