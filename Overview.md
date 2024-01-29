@@ -6,6 +6,8 @@ This feature can be primarily useful when creating and running microservice appl
 
 On the other hand, this library can be used to create a utility for uploading the required configurations into `ZooKeeper`.
 
+**Important!** Any subtree of a loaded Json object is available as a Json object, but if you try to read a node that is not in the tree of a previously loaded Json object, an exception will be thrown!
+
 All classes are contained in the `Net.Leksi.ZkJson` namespace.
 
 - [ZkJsonSerializer](ZkJsonSerializer-en) - the main class, which is the factory of the corresponding Json converter. Also has properties used for settings.
