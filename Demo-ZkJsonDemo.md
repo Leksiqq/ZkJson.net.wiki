@@ -69,6 +69,14 @@ Now let's read the data from `ZooKeeper` to the console:
 
 We received exactly the same file as the original one.
 
+As stated in [Overview](Overview), you can read subtrees:
+
+![run3a](https://github.com/Leksiqq/ZkJson.net/assets/103742789/8bc6998e-256d-4713-b6c9-348c5e54ef8b)
+
+, but you cannot read nodes that do not belong to previously loaded Json objects:
+
+![run3b](https://github.com/Leksiqq/ZkJson.net/assets/103742789/942c8fd2-bdda-40c1-8fce-90129794b42e)
+
 Let's take the update.json file:
 ````
 {
