@@ -24,7 +24,7 @@ The main class, which is the factory of the corresponding Json converter. Also h
 3. Properties of the heir whose names begin with the `-` sign are deleted.
 
 You can also add properties that are not contained in the base object. You can inherit from multiple objects.
-An example of work is given in (Demo:ZkJsonDemo)[Demo-ZkJsonDemo].
+An example of work is given in [Demo:ZkJsonDemo](Demo-ZkJsonDemo).
 #### Example
 ````
      ZkJsonSerializer configSerializer = new()
