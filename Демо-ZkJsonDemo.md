@@ -66,7 +66,7 @@
 
 Снова запустим запись из файла `test.json` в `ZooKeeper`:
 
-![run2](https://github.com/Leksiqq/ZkJson.net/assets/103742789/34e195a9-1a59-44b7-9dfd-8131c18d4b6b)
+![run2](https://github.com/Leksiqq/ZkJson.net/assets/103742789/d7e0fdc2-87df-449c-854e-5b1857f7d1e3)
 
 Успешно!
 
