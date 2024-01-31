@@ -18,6 +18,20 @@ The main class, which is the factory of the corresponding Json converter. Also h
 
 ### Methods
 - `public void Reset();` - Sets the `ZkJsonSerializer` instance to the ready state. Should be called after serialization or deserialization is performed when the instance needs to be reused.
+- `public JsonElement IncrementalSerialize(string basePropertyName);` - reads a tree with inheritance of properties of other objects. Such exploration is specified by a third property that provides a path to the base object. An example of work is given in (Demo:ZkJsonDemo)[Demo-ZkJsonDemo].
+#### Example
+````
+      ZkJsonSerializer configSerializer = new()
+      {
+          ...
+      };
+      configSerializationOption.Converters.Add(configSerializer);
+
+      TConfig Config = JsonSerializer.Deserialize<TConfig>(
+          configSerializer.IncrementalSerialize("base"),
+          configDeserializationOption
+      );
+````
 - `public async Task DeleteAsync();` - an auxiliary method not related to serialization or deserialization, but related to the internal implementation and also useful. Deletes a subtree.
 - `public async Task<bool> RootExists();` - an auxiliary method not related to serialization or deserialization, but related to the internal implementation and also useful. Reports whether `ZooKeeper` contains data at the path specified by the `Root` property.
 - `public async Task CreateRoot();` - an auxiliary method not related to serialization or deserialization, but related to the internal implementation and also useful. Creates the path specified by the `Root` property in `ZooKeeper` if it is missing.
