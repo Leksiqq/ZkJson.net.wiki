@@ -18,6 +18,26 @@ The main class, which is the factory of the corresponding Json converter. Also h
 
 ### Methods
 - `public void Reset();` - Sets the `ZkJsonSerializer` instance to the ready state. Should be called after serialization or deserialization is performed when the instance needs to be reused.
+- `public JsonElement IncrementalSerialize(string basePropertyName);` - reads a tree with objects inheriting properties of other objects. This inheritance is specified by an additional property containing the path to the base object. When this method is called on an object that contains a reference to the underlying object
+1. all properties of the base object are copied.
+2. Properties contained in both the base and the heir take on the values ​​set in the heir.
+3. Properties of the heir whose names begin with the `-` sign are deleted.
+
+You can also add properties that are not contained in the base object. You can inherit from multiple objects.
+An example of work is given in (Demo:ZkJsonDemo)[Demo-ZkJsonDemo].
+#### Example
+````
+     ZkJsonSerializer configSerializer = new()
+     {
+         ...
+     };
+     configSerializationOption.Converters.Add(configSerializer);
+
+     TConfig Config = JsonSerializer.Deserialize<TConfig>(
+         configSerializer.IncrementalSerialize("base"),
+         configDeserializationOption
+     );
+````
 - `public JsonElement IncrementalSerialize(string basePropertyName);` - reads a tree with inheritance of properties of other objects. Such exploration is specified by a third property that provides a path to the base object. An example of work is given in (Demo:ZkJsonDemo)[Demo-ZkJsonDemo].
 #### Example
 ````
