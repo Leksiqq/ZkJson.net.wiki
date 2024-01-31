@@ -14,8 +14,21 @@
 - `public List<ACL> AclList { get; set; } = [new ACL((int)Perms.ALL, Ids.ANYONE_ID_UNSAFE)];` - задаёт правило доступа ко ВСЕМ узлам создаваемого/обновляемого поддерева. По умолчанию установлен полный доступ.
 - `public ZkAction Action { get; set; } = ZkAction.Replace;` - задаёт способ обновления поддерева.
 ### Методы
-- `public void Reset();` - Устанавливает экземпляр `ZkJsonSerializer` в состояние готовности. Следует вызывать после выполнения сериализации или десериализации при необходимости повторного использования экземпляра.
-- `public JsonElement IncrementalSerialize(string basePropertyName);` - 
+- `public void Reset();` - устанавливает экземпляр `ZkJsonSerializer` в состояние готовности. Следует вызывать после выполнения сериализации или десериализации при необходимости повторного использования экземпляра.
+- `public JsonElement IncrementalSerialize(string basePropertyName);` - считывает дерево с наследованием объектами свойств других объектов. Такое наследование задаётся дополнительным свойством, содержащим путь к базовому объекту. Пример работы приведён в (Демо:ZkJsonDemo)[Demo-ZkJsonDemo].
+#### Пример
+````
+    ZkJsonSerializer configSerializer = new()
+    {
+        ...
+    };
+    configSerializationOption.Converters.Add(configSerializer);
+
+    TConfig Config = JsonSerializer.Deserialize<TConfig>(
+        configSerializer.IncrementalSerialize("base"),
+        configDeserializationOption
+    );
+````
 - `public async Task DeleteAsync();` - вспомогательный метод, не относящийся к сериализации или десериализации, но связанный с внутренней реализацией и к тому же полезный. Удаляет поддерево.
 - `public async Task<bool> RootExists();` - вспомогательный метод, не относящийся к сериализации или десериализации, но связанный с внутренней реализацией и к тому же полезный. Сообщает, присутствует ли в `ZooKeeper` данные по пути, заданном свойством `Root`.
 - `public async Task CreateRoot();` - вспомогательный метод, не относящийся к сериализации или десериализации, но связанный с внутренней реализацией и к тому же полезный. Создаёт в `ZooKeeper` путь, заданный свойством `Root`, если он отсутствует.
