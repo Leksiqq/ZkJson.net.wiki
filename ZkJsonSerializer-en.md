@@ -38,7 +38,7 @@ An example of work is given in (Demo:ZkJsonDemo)[Demo-ZkJsonDemo].
          configDeserializationOption
      );
 ````
-- `public JsonElement IncrementalSerialize(string basePropertyName);` - reads a tree with inheritance of properties of other objects. Such exploration is specified by a third property that provides a path to the base object. An example of work is given in (Demo:ZkJsonDemo)[Demo-ZkJsonDemo].
+- `public JsonElement IncrementalSerialize(string basePropertyName);` - reads a tree with inheritance of properties of other objects. Such exploration is specified by a third property that provides a path to the base object. An example of work is given in [Demo:ZkJsonDemo](Demo-ZkJsonDemo).
 #### Example
 ````
       ZkJsonSerializer configSerializer = new()
