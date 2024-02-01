@@ -23,7 +23,7 @@ The main class, which is the factory of the corresponding Json converter. Also h
 2. Properties contained in both the base and the heir take on the values ​​set in the heir.
 3. Properties of the heir whose names begin with the `-` sign are deleted.
 
-You can also add properties that are not contained in the base object. You can inherit from multiple objects.
+You can also add properties that are not contained in the base object. You can inherit from multiple objects, in which case the paths to the base objects are listed in an array.
 An example of work is given in [Demo:ZkJsonDemo](Demo-ZkJsonDemo).
 #### Example
 ````
