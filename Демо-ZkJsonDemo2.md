@@ -82,9 +82,9 @@
 ````
 и загрузим его в `ZooKeeper` в каталог `/leksi/microservices_demo/config`. Сначала проверим, что его там нет:
 
-![vm0](https://github.com/Leksiqq/ZkJson.net/assets/103742789/a1032c65-ef5d-45db-a00a-4c614fb8f458)
+![vm0](https://github.com/Leksiqq/ZkJson.net/assets/103742789/189bb3d3-110f-451e-a4d7-489a286d1bf1)
 
-Запустим приложение на запись из файла `test.json` в `ZooKeeper`:
+Запустим приложение на запись из файла `config.json` в `ZooKeeper`:
 
 ![run1](https://github.com/Leksiqq/ZkJson.net/assets/103742789/c9ff84c1-0ead-43ff-b3ff-a31f0fca75e1)
 
