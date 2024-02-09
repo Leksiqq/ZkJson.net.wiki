@@ -115,7 +115,7 @@
 
 Как было сказано в [Обзоре](Обзор2), можно читать поддеревья:
 
-![run3a](https://github.com/Leksiqq/ZkJson.net/assets/103742789/0de85e50-77ff-4f03-9c1e-fa901b4c6635)
+![run3a](https://github.com/Leksiqq/ZkJson.net/assets/103742789/0bf81b8d-ca77-47e4-a55b-c61ef38208f6)
 
 , но нельзя читать узлы, не относящиеся к ранее загруженным Json-объектам:
 
