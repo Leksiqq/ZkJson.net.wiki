@@ -18,7 +18,7 @@ The main class, which is the factory of the corresponding Json converter. Also h
 - `public async Task DeleteAsync();` - an auxiliary method not related to serialization or deserialization, but related to the internal implementation and also useful. Deletes a subtree.
 - `public async Task<bool> RootExists();` - an auxiliary method not related to serialization or deserialization, but related to the internal implementation and also useful. Reports whether `ZooKeeper` contains data at the path specified by the `Root` property.
 - `public async Task CreateRoot();` - an auxiliary method not related to serialization or deserialization, but related to the internal implementation and also useful. Creates the path specified by the `Root` property in `ZooKeeper` if it is missing.
-- `public JsonElement IncrementalSerialize(string scriptPrefix);` - reads a tree with simple [built-in language] command processing(#%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1 %8B-%D0%B2%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE-%D1 %8F%D0%B7%D1%8B%D0%BA%D0%B0), allowing parts of a JSON file to be reused.
+- `public JsonElement IncrementalSerialize(string scriptPrefix);` - reads a tree with simple [built-in language](#built-in-language-commands) command processing, allowing parts of a JSON file to be reused.
 
 ### Built-in language commands
 `<prefix>` is assigned based on personal preference. To work with a specific prefix, the `IncrementalSerialize(<prefix>)` method is called with it as an argument.
