@@ -86,7 +86,7 @@
 
 Запустим приложение на запись из файла `config.json` в `ZooKeeper`:
 
-![run1](https://github.com/Leksiqq/ZkJson.net/assets/103742789/9716243d-a064-4af0-8e0c-1953f93ce748)
+![run1](https://github.com/Leksiqq/ZkJson.net/assets/103742789/525429e3-e9d5-48fe-ba99-dcdd36591fa8)
 
 Получили исключение, так как не выполнили требование, что хотя бы родительский узел того, к которому происходит обращение, должен уже присутствовать ([ZkJson](ZkJson-ru), описание свойства `Root`)! 
 
