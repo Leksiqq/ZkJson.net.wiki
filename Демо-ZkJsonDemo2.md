@@ -92,7 +92,6 @@
 
 Так что создадим его руками:
 
-![vm1](https://github.com/Leksiqq/ZkJson.net/assets/103742789/4a83a209-401e-4ca2-b723-7162cef76bf5)
 
 Снова запустим запись из файла `config.json` в `ZooKeeper`:
 
@@ -107,7 +106,9 @@
 
 Видим, что какая-то похожая на наши данные структура появилась.
 
-Теперь прочитаем данные из `ZooKeeper` на консоль:
+Теперь прочитаем данные из `ZooKeeper` на кон
+![vm1](https://github.com/Leksiqq/ZkJson.net/assets/103742789/4bf61960-3bf9-4cd8-87c1-5c3ba47b9a41)
+соль:
 
 ![run3](https://github.com/Leksiqq/ZkJson.net/assets/103742789/aaa04e83-32a6-4977-a580-653f3a282320)
 
