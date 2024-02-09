@@ -141,14 +141,14 @@
 
 Посмотрим, что получилось:
 
-![run6](https://github.com/Leksiqq/ZkJson.net/assets/103742789/383adc37-724a-4ed1-b9c8-a929fc1f11da)
+![run6](https://github.com/Leksiqq/ZkJson.net/assets/103742789/fd95f6f2-b153-4bfe-99d8-d3b6ef277145)
 
 Как и ожидалось, изменилось значение `password`. 
 
 Теперь попробуем удалить результаты наших экспериментов:
 
 ![run4](https://github.com/Leksiqq/ZkJson.net/assets/103742789/d092dd4c-0c18-4649-a540-a55e73b79fa8)
-![vm3](https://github.com/Leksiqq/ZkJson.net/assets/103742789/27efb5f9-c39b-4678-a121-61fd1c7db9aa)
+![vm3](https://github.com/Leksiqq/ZkJson.net/assets/103742789/da546063-ec24-46ee-8a36-4c1514d84968)
 
 Ничего не осталось.
 
