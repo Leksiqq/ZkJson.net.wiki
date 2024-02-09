@@ -96,7 +96,7 @@
 
 Снова запустим запись из файла `config.json` в `ZooKeeper`:
 
-![run2](https://github.com/Leksiqq/ZkJson.net/assets/103742789/d7e0fdc2-87df-449c-854e-5b1857f7d1e3)
+![run2](https://github.com/Leksiqq/ZkJson.net/assets/103742789/b3e429ac-03bb-4a98-b7de-f37a2c3842d1)
 
 Успешно!
 
