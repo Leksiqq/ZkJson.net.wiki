@@ -92,9 +92,9 @@
 
 Так что создадим его руками:
 
-![vm1](https://github.com/Leksiqq/ZkJson.net/assets/103742789/d855bb41-196a-4abc-b9ce-a3157190ec49)
+![vm1](https://github.com/Leksiqq/ZkJson.net/assets/103742789/4a83a209-401e-4ca2-b723-7162cef76bf5)
 
-Снова запустим запись из файла `test.json` в `ZooKeeper`:
+Снова запустим запись из файла `config.json` в `ZooKeeper`:
 
 ![run2](https://github.com/Leksiqq/ZkJson.net/assets/103742789/d7e0fdc2-87df-449c-854e-5b1857f7d1e3)
 
