@@ -141,7 +141,7 @@
 
 Посмотрим, что получилось:
 
-![run6](https://github.com/Leksiqq/ZkJson.net/assets/103742789/d8633ad9-633b-4262-baab-7911868235ee)
+![run6](https://github.com/Leksiqq/ZkJson.net/assets/103742789/fbc6158a-1083-4412-9c57-ebcaf1764966)
 
 Как и ожидалось, изменилось значение `./para1/name` и удалился `./para2`.
 
