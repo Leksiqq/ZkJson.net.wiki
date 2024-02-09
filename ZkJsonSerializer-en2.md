@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # Class ZkJsonSerializer
 
 The main class, which is the factory of the corresponding Json converter. Also has properties used for settings.
