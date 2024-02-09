@@ -8,49 +8,79 @@
 
 Это консольное приложение, можно перейти в каталог с файлом ZkJsonDemo.exe и запустить его без параметров.
 
-![run0](https://github.com/Leksiqq/ZkJson.net/assets/103742789/668ce654-b45c-4849-8148-e7a9d82ae5c2)
+![run0](https://github.com/Leksiqq/ZkJson.net/assets/103742789/d7d7dd88-49b3-4435-93c1-6e3960ef6ddb)
 
 
-Возьмём файл test.json:
+Возьмём файл config.json:
 ````
 {
-  "common": {
-    "base1": {
-      "key": "key1",
-      "value":  123
-    }
-  }
-  "para1": {
-    "name": "zkeditor1",
-    "args": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "obj": {
-      "base": "../common/base1"
+  "kafka": {
+    "config1": {
+      "bootstrap.servers": "vm-kafka:9092",
+      "message.max.bytes": "10000000"
     }
   },
-  "para2": {
-    "name": "zkeditor2",
-    "args": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "done": false,
-    "obj": {
-      "value": 234,
-      "-key": "",
-      "base": "../common/base1"
+  "imapreaders": {
+    "config1": {
+      "host": "mail.office.lan",
+      "port": 143,
+      "varpath": "/leksi/microservices_demo/var/imapreaders",
+      "storage": {
+        "$:base": "../../storage/config1"
+      }
+    },
+    "finance@translog.org": {
+      "$:base": "config1",
+      "login": "finance1",
+      "password": "",
+      "storage": {
+        "$:base": "../../storage/config1"
+      },
+      "logging": {
+        "$:base": "../../Logging"
+      },
+      "kafka": {
+        "$:base": "../../kafka/config1",
+        "topics": [
+          "finance-e-mails",
+          "all-incoming"
+        ],
+        "sender": "$:eval($:path(-4, 1):$:path(-3, 1))"
+      },
+      "test": "$:value(../../Logging/LogLevel/Default)",
+      "test1": "$:value(kafka/bootstrap.servers)",
+      "test2": "$:path(-2, 1)",
+      "test3": "$:eval($:path(-3, 1):$:path(-2, 1)   $:value(../../Logging/LogLevel/Default))",
+      "test4": "$:value(port)"
+    }
+  },
+  "storage": {
+    "config1": {
+      "endpoint": "vm-kafka:9000",
+      "accessKey": "microservices_demo",
+      "secretKey": "microservices#_demo",
+      "bucket": "bucket1",
+      "folder": "/leksi/microservices_demo/storage/incoming"
+    }
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.Hosting.Lifetime": "Information",
+      "Debug": "Debug"
+    },
+    "Console": {
+      "None": "None"
+    },
+    "Kafka": {
+      "logger": {
+        "$:base": "../../kafka/config1"
+      }
     }
   }
 }
-
 ````
-и загрузим его в `ZooKeeper` в каталог `/ZkJsonDemo/test1`. Сначала проверим, что его там нет:
+и загрузим его в `ZooKeeper` в каталог `/leksi/microservices_demo/config`. Сначала проверим, что его там нет:
 
 ![vm0](https://github.com/Leksiqq/ZkJson.net/assets/103742789/a1032c65-ef5d-45db-a00a-4c614fb8f458)
 
