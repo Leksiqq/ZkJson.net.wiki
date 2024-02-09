@@ -24,6 +24,6 @@ It is also suggested that you familiarize yourself with the demonstration projec
 
 Sources are [here](../tree/master)
 
-NuGet Package: [Net.Leksi.ZkJson](https://www.nuget.org/packages/Net.Leksi.ZkJson/)
+NuGet Package: [Net.Leksi.ZkJson](https://www.nuget.org/packages/Net.Leksi.ZkJson/1.3.4
 
 **Next:** ([ZkJsonSerializer](ZkJsonSerializer-en))
