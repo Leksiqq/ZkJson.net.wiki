@@ -4,7 +4,7 @@
 
 Исходники лежат [здесь](../tree/master/ZkJsonDemo).
 
-Скомпилированные приложения для Windows (net8.0, net6.0) можно скачать [здесь](../releases/download/v1.3.3/ZkJsonDemo.zip).
+Скомпилированные приложения для Windows (net8.0, net6.0) можно скачать [здесь](../releases/download/v1.3.4/ZkJsonDemo.zip).
 
 Это консольное приложение, можно перейти в каталог с файлом ZkJsonDemo.exe и запустить его без параметров.
 
