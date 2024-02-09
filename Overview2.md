@@ -10,17 +10,17 @@ On the other hand, this library can be used to create a utility for uploading th
 
 All classes are contained in the `Net.Leksi.ZkJson` namespace.
 
-- [ZkJsonSerializer](ZkJsonSerializer-en) - the main class, which is the factory of the corresponding Json converter. Also has properties used for settings.
+- [ZkJsonSerializer](ZkJsonSerializer-en2) - the main class, which is the factory of the corresponding Json converter. Also has properties used for settings.
 
-- [ZkAction](ZkAction-en) - an enumeration whose elements correspond to the options for updating data in `ZooKeeper`.
+- [ZkAction](ZkAction-en2) - an enumeration whose elements correspond to the options for updating data in `ZooKeeper`.
 
-- [ZkStub](ZkStub-en) - a stub class to indicate to the serialization/deserialization processor that the appropriate Json converter should be used.
+- [ZkStub](ZkStub-en2) - a stub class to indicate to the serialization/deserialization processor that the appropriate Json converter should be used.
 
-- [ZkJsonException](ZkJsonException-ru) - an exception.
+- [ZkJsonException](ZkJsonException-en2) - an exception.
 
 It is also suggested that you familiarize yourself with the demonstration projects:
-- [Demo:ZkJsonDemo](Demo-ZkJsonDemo) - a utility for reading, writing and deleting `ZooKeeper` data. For simplicity, it is implemented without authentication and authorization.
-- [Demo:TestProject1](Demo-TestProject1) - shows an example usage for writing data generated programmatically using `LINQ`.
+- [Demo:ZkJsonDemo](Demo-ZkJsonDemo2) - a utility for reading, writing and deleting `ZooKeeper` data. For simplicity, it is implemented without authentication and authorization.
+- [Demo:TestProject1](Demo-TestProject12) - shows an example usage for writing data generated programmatically using `LINQ`.
 
 Sources are [here](../tree/v2.0.0)
 
