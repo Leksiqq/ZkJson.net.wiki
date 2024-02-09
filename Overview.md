@@ -16,7 +16,7 @@ All classes are contained in the `Net.Leksi.ZkJson` namespace.
 
 - [ZkStub](ZkStub-en) - a stub class to indicate to the serialization/deserialization processor that the appropriate Json converter should be used.
 
-- [ZkJsonException](ZkJsonException-ru) - an exception.
+- [ZkJsonException](ZkJsonException-en) - an exception.
 
 It is also suggested that you familiarize yourself with the demonstration projects:
 - [Demo:ZkJsonDemo](Demo-ZkJsonDemo) - a utility for reading, writing and deleting `ZooKeeper` data. For simplicity, it is implemented without authentication and authorization.
