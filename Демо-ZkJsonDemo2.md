@@ -148,7 +148,7 @@
 Теперь попробуем удалить результаты наших экспериментов:
 
 ![run4](https://github.com/Leksiqq/ZkJson.net/assets/103742789/d092dd4c-0c18-4649-a540-a55e73b79fa8)
-![vm3](https://github.com/Leksiqq/ZkJson.net/assets/103742789/da546063-ec24-46ee-8a36-4c1514d84968)
+![vm3](https://github.com/Leksiqq/ZkJson.net/assets/103742789/ceee632c-0c1f-4ceb-9891-e88e02574a7d)
 
 Ничего не осталось.
 
