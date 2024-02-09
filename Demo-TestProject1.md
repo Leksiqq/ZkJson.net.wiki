@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # Demo TestProject1
 
 Shown is a usage example for writing data generated programmatically using `LINQ`.
