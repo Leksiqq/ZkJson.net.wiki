@@ -44,7 +44,7 @@ Let's run the application to write from the `test.json` file in `ZooKeeper`:
 
 ![run1](https://github.com/Leksiqq/ZkJson.net/assets/103742789/c9ff84c1-0ead-43ff-b3ff-a31f0fca75e1)
 
-We received an exception because we did not meet the requirement that at least the parent node of the one being accessed must already be present ([ZkJson](ZkJson-en), description of the `Root` property)!
+We received an exception because we did not meet the requirement that at least the parent node of the one being accessed must already be present ([ZkJsonSerializer](ZkJsonSerializer-en), description of the `Root` property)!
 
 So let's create it manually:
 
