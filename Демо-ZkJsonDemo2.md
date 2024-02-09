@@ -103,13 +103,11 @@
 Посмотрим в `ZooKeeper`:
 
 
-![vm2](https://github.com/Leksiqq/ZkJson.net/assets/103742789/fc0063ea-d602-4305-a383-89bc9af0d7a5)
+![vm2](https://github.com/Leksiqq/ZkJson.net/assets/103742789/8a9610d3-9a3b-41f8-8a18-040697e06d6c)
 
 Видим, что какая-то похожая на наши данные структура появилась.
 
-Теперь прочитаем данные из `ZooKeeper` на кон
-![vm1](https://github.com/Leksiqq/ZkJson.net/assets/103742789/4bf61960-3bf9-4cd8-87c1-5c3ba47b9a41)
-соль:
+Теперь прочитаем данные из `ZooKeeper` на консоль:
 
 ![run3](https://github.com/Leksiqq/ZkJson.net/assets/103742789/aaa04e83-32a6-4977-a580-653f3a282320)
 
