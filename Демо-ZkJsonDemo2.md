@@ -109,7 +109,7 @@
 
 Теперь прочитаем данные из `ZooKeeper` на консоль:
 
-![run3](https://github.com/Leksiqq/ZkJson.net/assets/103742789/aaa04e83-32a6-4977-a580-653f3a282320)
+![run3](https://github.com/Leksiqq/ZkJson.net/assets/103742789/938204a7-a8e8-4e90-ac1d-bdfad98db63d)
 
 Получили точно такой же файл, как исходный.
 
