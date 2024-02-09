@@ -121,26 +121,23 @@
 
 ![run3b](https://github.com/Leksiqq/ZkJson.net/assets/103742789/e0ce1535-ba0d-4033-903b-7e669137a2bb)
 
-Теперь прочитаем дерево с учётом команд. В нашем случае мы обозначили префикс команд `"$"`. Для сравнения приводим рядом скриншоты с наследованием и без:
+Теперь прочитаем дерево с учётом команд. В нашем случае мы обозначили префикс команд `"$"`. Для сравнения приводим рядом скриншоты без учёта команд и с учётом:
 
 ![run3c](https://github.com/Leksiqq/ZkJson.net/assets/103742789/b2264f92-d966-4cff-99de-6a2b26e73f33)
 
-- 1 и 2 - ссылки на один и тот же базовый объект.
-- 3 - берём свойства базового объекта, но переписываем значение свойства `value` и удаляем свойство `key`.
-- 4 - просто копируем свойства базового объекта.
-
-Возьмём файл update.json:
+Возьмём файл passwords.json:
 ````
 {
-  "para1": {
-    "name": "zkeditor1-new"
-  },
-  "para2": null
+  "imapreaders": {
+    "finance@translog.org": {
+      "password": "veryS1ecr&etCombination"
+    }
+  }
 }
 ````
-и загрузим его в качестве **изменения** в `ZooKeeper` в каталог `/ZkJsonDemo/test1`.
+и загрузим его в качестве **изменения** в `ZooKeeper` в каталог `/leksi/microservices_demo/config`.
 
-![run5](https://github.com/Leksiqq/ZkJson.net/assets/103742789/52c457f3-7f6f-424a-9126-752e2e530865)
+![run5](https://github.com/Leksiqq/ZkJson.net/assets/103742789/d516f8e2-89d3-4e87-8df5-d16b0ea51030)
 
 Посмотрим, что получилось:
 
