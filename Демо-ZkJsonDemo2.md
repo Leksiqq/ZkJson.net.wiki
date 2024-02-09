@@ -141,9 +141,9 @@
 
 Посмотрим, что получилось:
 
-![run6](https://github.com/Leksiqq/ZkJson.net/assets/103742789/fbc6158a-1083-4412-9c57-ebcaf1764966)
+![run6](https://github.com/Leksiqq/ZkJson.net/assets/103742789/62af735e-3fb9-4895-b1b3-fe9e9d7db6b0)
 
-Как и ожидалось, изменилось значение `./para1/name` и удалился `./para2`.
+Как и ожидалось, изменилось значение `password`. 
 
 Теперь попробуем удалить результаты наших экспериментов:
 
