@@ -4,7 +4,7 @@
 
 Shown is a usage example for writing data generated programmatically using `LINQ`.
 
-The sources are [here](../tree/1.3.4/Test/TestProject1).
+The sources are [here](../tree/v1.3.4/Test/TestProject1).
 
 Here we create a sequence of several objects of an anonymous type, which we write to `ZooKeeper`, then read the json file.
 
