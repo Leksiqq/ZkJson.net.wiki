@@ -22,8 +22,8 @@ It is also suggested that you familiarize yourself with the demonstration projec
 - [Demo:ZkJsonDemo](Demo-ZkJsonDemo2) - a utility for reading, writing and deleting `ZooKeeper` data. For simplicity, it is implemented without authentication and authorization.
 - [Demo:TestProject1](Demo-TestProject12) - shows an example usage for writing data generated programmatically using `LINQ`.
 
-Sources are [here](../tree/v2.0.1)
+Sources are [here](../tree/v2.0.2)
 
-NuGet Package: [Net.Leksi.ZkJson](https://www.nuget.org/packages/Net.Leksi.ZkJson/2.0.1)
+NuGet Package: [Net.Leksi.ZkJson](https://www.nuget.org/packages/Net.Leksi.ZkJson/2.0.2)
 
 **Next:** ([ZkJsonSerializer](ZkJsonSerializer-en2))
