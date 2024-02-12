@@ -4,9 +4,9 @@
 
 Utility for reading, writing and deleting ZooKeeper data. For simplicity, it is implemented without authentication and authorization.
 
-The sources are [here](../tree/v2.0.0/ZkJsonDemo).
+The sources are [here](../tree/v2.0.1/ZkJsonDemo).
 
-Compiled applications for Windows (net8.0, net6.0) can be downloaded [here](../releases/download/v2.0.0/ZkJsonDemo.zip).
+Compiled applications for Windows (net8.0, net6.0) can be downloaded [here](../releases/download/v2.0.1/ZkJsonDemo.zip).
 
 This is a console application, you can go to the directory with the ZkJsonDemo.exe file and run it without parameters.
 
